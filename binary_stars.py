@@ -23,16 +23,16 @@ s2vx=[]
 s2vy=[]
 
 #asking user for initial values and mass:
-m1=float(input("enter mass of star 1"))
-m2=float(input("enter mass of star 2"))
-s1ipx=float(input("enter  x coordinates of star 1"))
-s2ipx=float(input("enter  x coordinates of star 2"))
-s1ipy=float(input("enter  y coordinates of star 1"))
-s2ipy=float(input("enter  y coordinates of star 2"))
-s1ivx=float(input("enter x component of velocity of star 1"))
-s1ivy=float(input("enter y component of velocity of star 1"))
-s2ivx=float(input("enter x component of velocity of star 2"))
-s2ivy=float(input("enter y component of velocity of star 2"))
+m1=float(input("enter mass of star 1:"))
+m2=float(input("enter mass of star 2:"))
+s1ipx=float(input("enter  x coordinates of star 1:"))
+s2ipx=float(input("enter  x coordinates of star 2:"))
+s1ipy=float(input("enter  y coordinates of star 1:"))
+s2ipy=float(input("enter  y coordinates of star 2:"))
+s1ivx=float(input("enter x component of velocity of star 1:"))
+s1ivy=float(input("enter y component of velocity of star 1:"))
+s2ivx=float(input("enter x component of velocity of star 2:"))
+s2ivy=float(input("enter y component of velocity of star 2:"))
 
 
 def force(r):
