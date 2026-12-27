@@ -1,5 +1,4 @@
 
-#TANISHKA ANDANIA
 #Programme to plot the trajectories of the stars part of a binary star system, for a set interval of time
 
 import math
@@ -7,7 +6,7 @@ import matplotlib.pyplot as plt
 
 dt=0.1
 t=0
-#taking G=1, since the actual value is very small
+#using normalised units, G=1
 # this makes gravitational effects more noticeable even for smaller masses and distances
 G=1
 
