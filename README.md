@@ -9,7 +9,7 @@ A pure-Python numerical simulation that calculates and plots the 2D orbital traj
 * **Zero Heavy Dependencies:** Built using only Python's standard `math` module and `matplotlib`.
 
 ## Sample Output
-![Binary Star Orbits]("C:\Users\Dell\Desktop\ta5x\orbits-spirals.jpeg")
+![Binary Star Orbits](orbits-spirals.jpeg)
 
 ## How to Run
 1. Make sure you have Python and `matplotlib` installed:
@@ -25,6 +25,6 @@ A pure-Python numerical simulation that calculates and plots the 2D orbital traj
 ### Example Initial Values (Stable Elliptical Orbit)
 If you want to test a bound binary orbit right away, try entering these values:
 
-![Sample Value For The Above Mentioned Output]("C:\Users\Dell\Desktop\ta5x\spiral_orbit_data.jpeg")
+![Sample Value For The Above Mentioned Output](spiral_orbit_data.jpeg)
 
 
