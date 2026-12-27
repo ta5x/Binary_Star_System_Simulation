@@ -26,5 +26,5 @@ A pure-Python numerical simulation that calculates and plots the 2D orbital traj
 If you want to test a bound binary orbit right away, try entering these values:
 
 ![Sample Value For The Above Mentioned Output]("C:\Users\Dell\Desktop\ta5x\spiral_orbit_data.jpeg")
-| **Initial $v_y$** | `-1.1` | `1.1` |
+
 
