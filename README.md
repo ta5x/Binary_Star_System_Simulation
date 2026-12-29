@@ -11,17 +11,6 @@ A pure-Python numerical simulation that calculates and plots the 2D orbital traj
 ## Sample Output
 ![Binary Star Orbits](orbits-spirals.jpeg)
 
-## How to Run
-1. Make sure you have Python and `matplotlib` installed:
-   ```bash
-   pip install matplotlib
-   ```
-2. Run the script:
-   ```bash
-   python binary_stars.py
-   ```
-3. Enter your initial conditions when prompted.
-
 ### Example Initial Values (Stable Elliptical Orbit)
 If you want to test a bound binary orbit right away, try entering these values:
 
